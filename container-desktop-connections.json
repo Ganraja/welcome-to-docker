@@ -1,0 +1,65 @@
+{
+  "version": "5.2.14",
+  "connections": [
+    {
+      "id": "host.TEMPLATE-WSL-DOCKER-CONNECTION",
+      "name": "WSL",
+      "label": "Custom WSL distribution",
+      "host": "docker.host.example",
+      "engine": "docker",
+      "settings": {
+        "api": {
+        "baseURL": "http://localhost",
+        "connection": {
+          "uri": "",
+          "relay": ""
+        },
+        "autoStart": true
+        },
+        "program": {
+        "name": "docker",
+        "path": "",
+        "version": ""
+        },
+        "rootfull": false,
+        "mode": "mode.automatic",
+        "controller": {
+        "name": "wsl",
+        "path": "",
+        "version": "",
+        "scope": "user"
+        }
+      }
+    },
+    {
+      "id": "host.TEMPLATE-LINUX-DOCKER-CONNECTION",
+      "name": "Linux",
+      "label": "Custom WSL distribution",
+      "host": "docker.host.example",
+      "engine": "docker",
+      "settings": {
+        "api": {
+        "baseURL": "http://localhost",
+        "connection": {
+          "uri": "",
+          "relay": ""
+        },
+        "autoStart": true
+        },
+        "program": {
+        "name": "docker",
+        "path": "",
+        "version": ""
+        },
+        "rootfull": false,
+        "mode": "mode.automatic",
+        "controller": {
+        "name": "wsl",
+        "path": "",
+        "version": "",
+        "scope": "user"
+        }
+      }
+    }
+  ]
+}
